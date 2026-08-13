@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Distance.BhaskaraPage"
+             Title="Fórmula de Bhaskara">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="18">
+
+            <Label Text="Calculadora de Bhaskara"
+                   FontSize="20" FontAttributes="Bold" HorizontalOptions="Center"/>
+
+            <Label Text="Coeficientes da equação ax² + bx + c = 0" FontSize="14"/>
+
+            <Entry x:Name="entryA" Placeholder="A (coeficiente quadrático)" Keyboard="Numeric"/>
+            <Entry x:Name="entryB" Placeholder="B (coeficiente linear)" Keyboard="Numeric"/>
+            <Entry x:Name="entryC" Placeholder="C (constante)" Keyboard="Numeric"/>
+
+            <Button x:Name="buttonCalcularRaizes"
+                    Text="Calcular Raízes"
+                    Clicked="OnCalcularRaizesClicked"/>
+
+            <Label x:Name="labelMensagem"
+                   Text=""
+                   FontSize="14"
+                   TextColor="Red"
+                   IsVisible="False"
+                   HorizontalOptions="Center"/>
+
+            <Frame BorderColor="DarkGray" Padding="12" HasShadow="False">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Delta (Δ)" FontSize="14" FontAttributes="Bold"/>
+                    <Label x:Name="labelDelta" Text="—" FontSize="18"/>
+
+                    <Label Text="Raízes" FontSize="14" FontAttributes="Bold"/>
+                    <Label x:Name="labelRaizes" Text="—" FontSize="18"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Ir para Distância"
+                    Clicked="OnIrParaDistanciaClicked"
+                    BackgroundColor="Transparent"
+                    TextColor="Blue"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

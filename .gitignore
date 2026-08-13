@@ -1,0 +1,14 @@
+# Pastas de build geradas automaticamente pelo Visual Studio / .NET
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db

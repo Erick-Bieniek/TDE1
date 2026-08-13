@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Distance.MainPage"
+             Title="Distância entre Pontos">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="18">
+
+            <Image Source="dist.png" Aspect="AspectFit" HeightRequest="140"/>
+
+            <Label Text="Calculadora de Distância entre Dois Pontos"
+                   FontSize="20" FontAttributes="Bold" HorizontalOptions="Center"/>
+
+            <Label Text="Ponto A" FontSize="16" FontAttributes="Bold"/>
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Entry x:Name="entryX1" Grid.Column="0" Placeholder="X1" Keyboard="Numeric"/>
+                <Entry x:Name="entryY1" Grid.Column="1" Placeholder="Y1" Keyboard="Numeric"/>
+            </Grid>
+
+            <Label Text="Ponto B" FontSize="16" FontAttributes="Bold"/>
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Entry x:Name="entryX2" Grid.Column="0" Placeholder="X2" Keyboard="Numeric"/>
+                <Entry x:Name="entryY2" Grid.Column="1" Placeholder="Y2" Keyboard="Numeric"/>
+            </Grid>
+
+            <Button x:Name="buttonCalcularDistancia"
+                    Text="Calcular Distância"
+                    Clicked="OnCalcularDistanciaClicked"/>
+
+            <Label x:Name="labelMensagem"
+                   Text=""
+                   FontSize="14"
+                   TextColor="Red"
+                   IsVisible="False"
+                   HorizontalOptions="Center"/>
+
+            <Frame BorderColor="DarkGray" Padding="12" HasShadow="False">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Resultado" FontSize="14" FontAttributes="Bold"/>
+                    <Label x:Name="labelDistancia" Text="—" FontSize="22" FontAttributes="Bold"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Ir para Bhaskara"
+                    Clicked="OnIrParaBhaskaraClicked"
+                    BackgroundColor="Transparent"
+                    TextColor="Blue"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
